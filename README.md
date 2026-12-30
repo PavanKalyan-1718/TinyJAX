@@ -1,8 +1,10 @@
 # TinyJAX
 
+[![CI](https://github.com/PavanKalyan-1718/TinyJAX/actions/workflows/test.yml/badge.svg)](https://github.com/PavanKalyan-1718/TinyJAX/actions)
+
 Make scalar reverse-mode differentiation inspectable and checkable.
 
-**Status: tested local core, not the complete production system described in the brief.**
+**Status: working local implementation. See limitations below.**
 
 ![Implemented architecture](architecture.svg)
 
@@ -24,7 +26,7 @@ The demo's maximum absolute gradient error was approximately `4.40e-10` over its
 
 Python expression → Value graph → Topological traversal → Reverse accumulation → Finite differences.
 
-The small local core isolates correctness invariants before introducing network services. Tests run without cloud accounts or credentials. All sample inputs are synthetic; employer/client code and data are excluded. This repository is an independent portfolio project, not evidence of past employer deployment.
+The small local core isolates correctness invariants before introducing network services. Tests run without cloud accounts or credentials. All sample inputs are synthetic; employer/client code and data are excluded. This repository contains project code, not employer implementation details.
 
 ## Scope still to build
 
